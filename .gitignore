@@ -1,0 +1,9 @@
+# Global ignores for both client and server
+node_modules/
+.env
+.env.local
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
