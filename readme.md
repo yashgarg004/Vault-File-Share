@@ -1,6 +1,7 @@
 <div align="center">
   <h1>🔐 VaultSend</h1>
   <p><strong>Secure, fast, and modern file sharing — built on the MERN stack.</strong></p>
+  <h2> Currently Working on it </h2>
   
 </div>
 
@@ -111,7 +112,7 @@ vault-file-share/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/vault-file-share.git
+git clone https://github.com/yashgarg004/vault-file-share.git
 cd vault-file-share
 ```
 
@@ -269,11 +270,11 @@ This project is licensed under the [MIT License](./LICENSE).
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/your-profile)
+- GitHub: [@yashgarg004](https://github.com/your-username)
+- LinkedIn: [yash-garg963](https://linkedin.com/in/your-profile)
 
 ***
 
 <div align="center">
-  Made with ❤️ in Greater Noida, India
+  Developed By Yash Garg
 </div>
